@@ -30,7 +30,7 @@ it("deve validar mensagem de erro ao enviar sem preencher campo Email",()=>{
   cy.get('#btn-submit').click()
   cy.get('#alert-container').should('contain','Por favor, preencha o campo E-mail')
 })
-it("deve validar mensagem de erro ao enviar sem preencher campo",()=>{
+it("deve validar mensagem de erro ao enviar sem preencher campo Assunto",()=>{
   cy.get('[name="name"]').type("leonardo")
   cy.get('[name="email"]').type("teste@teste.com")
   //cy.get('[name="subject"]').select("Parcerias")
@@ -38,7 +38,7 @@ it("deve validar mensagem de erro ao enviar sem preencher campo",()=>{
   cy.get('#btn-submit').click()
   cy.get('#alert-container').should('contain','Por favor, selecione o Assunto')
 })
-it("deve validar mensagem de erro ao enviar sem preencher campo",()=>{
+it("deve validar mensagem de erro ao enviar sem Escrever a Mensagem",()=>{
   cy.get('[name="name"]').type("leonardo")
   cy.get('[name="email"]').type("teste@teste.com")
   cy.get('[name="subject"]').select("Parcerias")

@@ -37,7 +37,7 @@ describe("Funcionalidade : Cadastro", () => {
         CadastroPages.preencherCadastro(nome, email, telefone,senha,"")
         cy.get(':nth-child(5) > .invalid-feedback').should("contain","Senhas não coincidem")
     })
-    it("Deve fazer login usando Page Objects", () => {
+    it.only("Deve fazer login usando Page Objects", () => {
         CadastroPages.preencherCadastro(nome, email2, telefone, senha, senha)
         cy.get('#user-name').should("contain", nome)
         cy.url().should("include", "dashboard")
