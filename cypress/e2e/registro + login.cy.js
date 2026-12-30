@@ -8,7 +8,7 @@ let emailjs = `leonardo${Date.now()}@teste.com`
 describe('Funcionalidade : registro + login', () => {
   it('Deve fazer registro e login com sucesso', () => {
     cy.visit('register.html')
-    cy.registro(nome,emailjs,telefone,senha,senha)
+    cy.preencherCadastro(nome,emailjs,telefone,senha,senha)
     cy.get('#user-name').should("contain",nome)
     cy.url().should("include","dashboard")
     cy.clearLocalStorage()
